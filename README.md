@@ -4,8 +4,6 @@
 
 ## 🧑‍💻 Sobre mim
 
-Minha parte favorita do curso de **Desenvolvimento Full Stack** é o **front-end**. Gosto de ver a página ganhar forma no navegador e de programar o que acontece a cada clique.
-
 - Uso **HTML e CSS** para estruturar e estilizar páginas.
 - Pratico lógica de programação e crio interações com **JavaScript e TypeScript**.
 - Estou aprendendo a organizar interfaces em componentes reutilizáveis com **Angular**.
