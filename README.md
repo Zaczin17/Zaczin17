@@ -18,8 +18,3 @@
 
 ---
 
-## 🌌 Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Zaczin17&amp;color=blueviolet&amp;style=for-the-badge" alt="Visitas ao perfil de Zaczin17" />
-</p>
